@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Web Development Practical</title>
+  <!-- link to external CSS (TASK 3) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- semantic header with site title and navigation (TASK 1 & 3) -->
+  <header>
+    <h1 id="mainTitle">My Web Development Journey</h1>    <!-- ID selector used: #mainTitle -->
+    <nav class="menu">                                     <!-- class selector used: .menu -->
+      <ul>                                                  <!-- descendant selector used: nav ul li -->
+        <li><a href="index.html" class="active">🏠 Home</a></li>
+        <li><a href="contact.html">📬 Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- main content area (TASK 1) -->
+  <main>
+
+    <!-- introductory section with <section> and <article> (TASK 1) -->
+    <section class="intro">
+      <article>
+        <h2 class="highlight">About me</h2>                <!-- class selector .highlight also used -->
+        <p>Hello! I'm Spices,a motivated student who enjoys learning new digital skills and improving my knowledge through practical experience. a passionate learner diving into the world of web development.<br>
+        I enjoy solving problems and turning ideas into interactive experiences.</p>
+        
+        <p>Web development fascinates me because it blends logic with creativity.<br>
+          I am interested in web development because it allows me to combine creativity with technical skills to build useful and interactive websites.
+        Every project is a chance to build something useful and beautiful for people worldwide.</p>
+        <!-- horizontal rule (TASK 1) -->
+        <hr>
+        <p><em>“Making the web a better place, one line of code at a time.”</em></p>
+      </article>
+    </section>
+
+    <!-- TASK 2: Lists, table, media -->
+    <section class="content-section">
+
+      <!-- unordered list: 3 favourite websites -->
+      <h3>🔖 Favourite learning platforms</h3>
+      <ul>
+        <li><a href="https://developer.mozilla.org/" target="_blank">MDN Web Docs</a></li>
+        <li><a href="https://css-tricks.com/" target="_blank">CSS-Tricks</a></li>
+        <li><a href="https://javascript.info/" target="_blank">JavaScript.info</a></li>
+      </ul>
+
+      <!-- ordered list: 5 programming languages -->
+      <h3>📚 Languages I'm learning (in order of appearance)</h3>
+      <ol>
+        <li>HTML & CSS</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+        <li>Java</li>
+        <li>TypeScript</li>
+      </ol>
+
+      <!-- Table: 3x3 with thead, tbody (TASK 2) -->
+      <h3>📊 Current grades overview</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Subject</th>
+            <th>Teacher</th>
+            <th>Marks</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>HTML5</td><td>PIERRA BWIZA</td><td>99</td></tr>
+          <tr><td>CSS3</td><td>TELESPHORE</td><td>98</td></tr>
+          <tr><td>JavaScript</td><td>UWABERA</td><td>91</td></tr>
+        </tbody>
+      </table>
+
+      <!-- Media: image + figure/figcaption (TASK 2) -->
+      <figure class="media-figure">
+        <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+             alt="Lines of code on a modern laptop screen" 
+             width="400">
+        <figcaption>Fig.1 — Coding in action (photo by Unsplash)</figcaption>
+      </figure>
+
+      <!-- external hyperlink (TASK 2) -->
+      <p>Check out my <a href="https://github.com/" target="_blank" class="external-link">GitHub profile</a> for more projects.</p>
+
+      <!-- video element (using controls + fallback message) (TASK 2) -->
+      <figure>
+        <video width="400" controls>
+          <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        <figcaption>Sample video — Big Buck Bunny (open source)</figcaption>
+      </figure>
+    </section>
+
+    <!-- TASK 5: interactive buttons (JavaScript) -->
+    <section class="interactive-zone">
+      <h3>🎮 Playground (JavaScript fun)</h3>
+    
+      <button id="bgColorBtn"> Change background color</button>
+      <button id="dateBtn">📅 Show current date/time</button>
+      <button id="toggleThemeBtn">🌓 Toggle light/dark mode</button>
+      <button id="toggleSectionBtn"> Show/hide the table above</button>
+
+      <!-- extra paragraph to demonstrate text change -->
+      <p id="demoText">This text will change when you press the button.</p>
+    </section>
+
+  </main>
+
+  <!-- semantic footer (TASK 1) -->
+  <footer>
+    <p>© 2025 Spices — web development practical. All rights reserved.</p>
+    <p>📍 Valid HTML5 & CSS • tested in major browsers</p>
+  </footer>
+
+  <!-- external JavaScript (TASKS 4, 5)  -->
+  <script src="script.js"></script>
+</body>
+</html>
