@@ -1,0 +1,200 @@
+/* ========== style.css ========== */
+/* TASK 3: CSS Styling & Specificity */
+/* Background color for body (element selector) */
+body {
+  background-color: #f4f7fc;   /* soft background */
+  font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+  color: #1e2b37;
+  margin: 0;
+  padding: 20px;
+  line-height: 1.5;
+  transition: background-color 0.3s ease, color 0.2s ease;
+}
+
+/* ID selector (#mainTitle) — highest specificity */
+#mainTitle {
+  color: #0a3d5e;
+  border-left: 6px solid #2a7faa;
+  padding-left: 15px;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+
+/* Class selector (.menu) — navigation styling */
+.menu {
+  background-color: #1e4a6b;
+  padding: 10px 20px;
+  border-radius: 40px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Descendant selector (nav ul li) */
+nav ul li {
+  display: inline;
+  margin-right: 30px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px 12px;
+  border-radius: 30px;
+  transition: background-color 0.2s;
+}
+
+/* Pseudo-class (a:hover) */
+nav ul li a:hover {
+  background-color: #ffb74d;
+  color: #1e2b37;
+}
+
+/* active link style */
+nav ul li a.active {
+  background-color: #ff9800;
+  color: #1e2b37;
+}
+
+/* Element selector (p, h1, h2) — basic typography */
+p {
+  margin: 0.8rem 0;
+}
+
+h1, h2, h3 {
+  color: #14445f;
+}
+
+/* class selector .highlight */
+.highlight {
+  background-color: #fff3e0;
+  padding: 0.2rem 0.8rem;
+  border-radius: 30px;
+  display: inline-block;
+  border: 1px dashed #ff9800;
+}
+
+/* ----- table styling (borders, spacing) ----- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+th, td {
+  border: 1px solid #b0bec5;
+  padding: 12px 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #2a7faa;
+  color: white;
+  font-weight: 600;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #e9f0f5;
+}
+
+/* hover effect on table rows (pseudo-class) */
+tbody tr:hover {
+  background-color: #ffe0b2;
+  transition: 0.2s;
+}
+
+/* ----- buttons (styled & hover effects) ----- */
+button {
+  background-color: #2a7faa;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  margin: 8px 8px 8px 0;
+  border-radius: 50px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.1s ease, background-color 0.2s, box-shadow 0.2s;
+}
+
+/* pseudo-class button:hover */
+button:hover {
+  background-color: #ff9800;
+  transform: scale(1.02);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+/* ----- figure & media styling ----- */
+.media-figure img, figure img {
+  border-radius: 16px;
+  border: 3px solid white;
+  box-shadow: 0 10px 15px -5px rgba(0,40,60,0.2);
+}
+
+figcaption {
+  font-style: italic;
+  color: #2c5f7e;
+  margin-top: 6px;
+}
+
+/* external link style */
+a.external-link {
+  color: #c4450c;
+  text-decoration: underline wavy #ffb74d;
+  font-weight: 500;
+}
+
+a.external-link:hover {
+  color: #a33308;
+  text-decoration: underline solid;
+}
+
+/* ----- interactive section spacing ----- */
+.interactive-zone {
+  background-color: rgba(255,255,255,0.6);
+  border-radius: 30px;
+  padding: 20px;
+  margin-top: 40px;
+  border: 1px solid #cbdae9;
+}
+
+/* dark mode class toggled by JS (TASK 5) */
+.dark-mode {
+  background-color: #1f2c38;
+  color: #e0e9f0;
+}
+.dark-mode #mainTitle {
+  color: #ffb74d;
+  border-left-color: #ff9800;
+}
+.dark-mode table, .dark-mode th, .dark-mode td {
+  border-color: #4a6572;
+}
+.dark-mode th {
+  background-color: #375f77;
+}
+.dark-mode .menu {
+  background-color: #0b3b4f;
+}
+/* ensure hover works in dark mode */
+.dark-mode tbody tr:hover {
+  background-color: #5f4b2e;
+}
+
+/* responsiveness / clean look */
+footer {
+  margin-top: 50px;
+  border-top: 2px solid #cbdae9;
+  padding-top: 15px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #2f5570;
+}
+
+/* Specificity demo: ID > class > element */
+#mainTitle { color: #0a3d5e; }                     /* ID wins */
+.highlight { color: #b23c1c; }                      /* class */
+h2 { color: #1b5e7a; }                              /* element */
+/* on <h2 class="highlight">, #mainTitle not applies, but ID beats class if same element? Here h2 gets .highlight (class) and h2 element. class .highlight wins over element h2 for color property */
+/* To really see ID power, #mainTitle is on h1, which overrides anything else */
