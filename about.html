@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Web Development Practical — Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1 id="mainTitle">Contact & Feedback</h1>
+    <nav class="menu">
+      <ul>
+        <li><a href="index.html">🏠 Home</a></li>
+        <li><a href="contact.html" class="active">📬 Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2 class="highlight">Get in touch</h2>
+      <p>Fill out the form below. All fields are required. (demo validation with JavaScript)</p>
+    </section>
+
+    <!-- TASK 4: Form with validation -->
+    <form id="contactForm">
+      <div>
+        <label for="fullName">Full name:</label><br>
+        <input type="text" id="fullName" name="fullName" placeholder="e.g., Alex Rivera">
+      </div>
+      <div>
+        <label for="email">Email address:</label><br>
+        <input type="email" id="email" name="email" placeholder="name@example.com">
+      </div>
+      <div>
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="4" cols="40" placeholder="Write your message..."></textarea>
+      </div>
+      <button type="submit" id="submitBtn">📨 Send message</button>
+    </form>
+
+    <!-- extra note: validation done in script.js -->
+    <hr>
+    <p>You can also reach me via <a href="https://linkedin.com" target="_blank">LinkedIn</a> (example).</p>
+  </main>
+
+  <footer>
+    <p>© 2025 Alex — contact page with JS validation.</p>
+  </footer>
+
+  <!-- same external script handles validation (TASK 4) and extras -->
+  <script src="script.js"></script>
+</body>
+</html>
